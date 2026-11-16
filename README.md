@@ -39,8 +39,8 @@ Kennesaw State University | December 2019
 
 ## Professional Development
 
-- Google Data Analytics Professional Certificate | Completed
-- Inside LVMH Certificate | In Progress
+- Google Data Analytics Professional Certificate 
+- Inside LVMH Certificate 
 - Power BI Essential Training
 - Tableau Business Insights
 - SQL Essential Learning
