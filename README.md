@@ -28,6 +28,11 @@ Combined SQL performance analysis, Python feature engineering and clustering, an
 
 [View Project 03](./project-03-category-lifecycle/README.md)
 
+### 04 | Fashion Retail Demand Forecasting & Predictive Sales Analysis
+Analyzed H&M retail transaction data using Python to compare weekly demand forecasting methods, evaluate model performance, and develop inventory and merchandising recommendations.
+
+[View Project 04](./project-04-fashion-retail-forecasting/README.md)
+
 ## Education
 
 **Master of Science, Business Intelligence**  
@@ -47,7 +52,7 @@ Kennesaw State University | December 2019
 
 ## Portfolio Website
 
-[Visit my portfolio website](https://otter-q56d3v.my.canva.site/joleighshipman-portfolio-site)
+[Visit my portfolio website](https://otter-q56d3v.my.canva.site/joleighdshipman)
 
 ## Contact
 
