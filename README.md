@@ -39,6 +39,12 @@ Analyzed H&M fashion retail customer data to identify behavioral segments and pr
 
 [View Project 5](project-05-predictive-consumer-behavior/)
 
+### 06 | Predictive Consumer Intelligence & Product Assortment Strategy
+
+Analyzed H&M fashion retail data to evaluate product assortment performance, consumer-product purchasing affinity, and product-level demand forecasting to identify merchandising opportunities and assess predictive model performance.
+
+[View Project 06](project-06-predictive-consumer-intelligence/README.md)
+
 ## Education
 
 **Master of Science, Business Intelligence**  
