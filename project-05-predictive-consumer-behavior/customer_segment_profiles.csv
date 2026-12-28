@@ -1,0 +1,5 @@
+segment,customer_count,avg_recency,median_recency,avg_frequency,median_frequency,avg_monetary,median_monetary,avg_items,median_items
+0,375737,149.613,100.0,7.455,7.0,0.628,0.559,24.035,22.0
+1,217522,41.873,24.0,22.7,19.0,2.512,1.888,87.217,69.0
+2,569628,431.062,437.0,1.507,1.0,0.12,0.089,4.388,3.0
+3,199394,54.325,50.0,2.423,2.0,0.171,0.146,6.45,6.0
