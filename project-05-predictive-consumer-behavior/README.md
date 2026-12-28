@@ -47,6 +47,14 @@ Segment names are descriptive interpretations of observed behavior, not official
 
 ### 3. Predictive Modeling
 
+### Model Performance Comparison
+
+![Model Performance Comparison](model_comparison.png)
+
+### Customer Segment Distributions
+
+![Customer Segment Boxplots](customer_segment_boxplots.png)
+
 Created a temporally defined binary target:
 
 - Observation period: September 20, 2018 – June 22, 2020
