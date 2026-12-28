@@ -33,6 +33,12 @@ Analyzed H&M retail transaction data using Python to compare weekly demand forec
 
 [View Project 04](./project-04-fashion-retail-forecasting/README.md)
 
+### Project 5: Predictive Consumer Behavior & Customer Segmentation
+
+Analyzed H&M fashion retail customer data to identify behavioral segments and predict future purchasing activity using RFM analysis, clustering, Logistic Regression, and Random Forest.
+
+[View Project 5](project-05-predictive-consumer-behavior/)
+
 ## Education
 
 **Master of Science, Business Intelligence**  
