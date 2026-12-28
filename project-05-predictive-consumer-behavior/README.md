@@ -1,5 +1,9 @@
 # Project 05 | Predictive Consumer Behavior & Customer Segmentation
 
+## Business Case Study
+
+For a business-focused overview of the problem, methodology, key findings, recommendations, and limitations, see the [Project 5 Business Case Study](BUSINESS_CASE_STUDY.md).
+
 ## Project Overview
 
 This project uses the H&M Personalized Fashion Recommendations transaction dataset to examine customer purchasing behavior, develop behavioral segments, and predict whether historical customers make a purchase during a defined future observation window.
