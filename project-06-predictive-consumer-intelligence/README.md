@@ -100,28 +100,28 @@ Python · Pandas · NumPy · Scikit-learn · Matplotlib · Google Colab
 
 | File | Description |
 |---|---|
-| `Project_6_Predictive_Consumer_Intelligence.ipynb` | Complete analytical notebook |
-| `BUSINESS_CASE_STUDY.md` | Detailed written case study |
-| `Project_6_Predictive_Consumer_Intelligence_Case_Study.pdf` | PDF case study |
-| `category_color_performance.csv` | Category-level color performance |
-| `category_forecast_comparison.csv` | Forecast performance by category |
-| `category_pair_affinity.csv` | Cross-category purchasing affinity |
-| `overall_model_comparison.csv` | Overall model benchmark comparison |
-| `product_forecast_comparison.csv` | Product-level forecast performance |
-| `product_pair_affinity.csv` | Product co-purchase affinity |
-| `product_type_performance.csv` | Product-type performance |
-| `product_volatility_forecast_performance.csv` | Demand volatility and forecast performance |
-| `product_weekly_forecast_predictions.csv` | Actual and predicted weekly sales |
-| `top_100_product_weekly_sales.csv` | Weekly sales history for selected products |
-| `swimwear_model_summary.csv` | Aggregate swimwear model comparison |
-| `swimwear_forecast_stability.csv` | Swimwear forecast stability |
-| `swimwear_weekly_forecast_evaluation.csv` | Weekly swimwear forecast results |
-| `product_sales_concentration.png` | Product sales concentration chart |
-| `category_forecast_performance.png` | Forecast performance by category |
-| `volatility_vs_forecast_performance.png` | Demand volatility analysis |
-| `swimwear_absolute_forecast_errors.png` | Swimwear forecast error chart |
+| [Analytical Notebook](Project_6_Predictive_Consumer_Intelligence.ipynb) | Complete Python analysis, methodology, and modeling workflow |
+| [Business Case Study (PDF)](Project_6_Predictive_Consumer_Intelligence_Case_Study.pdf) | Polished, presentation-ready case study |
+| [Business Case Study (Markdown)](BUSINESS_CASE_STUDY.md) | Detailed written analysis and findings |
+| [Supporting Files (ZIP)](Project_6_Supporting_Files.zip) | 17 CSV datasets and analytical visualizations |
 
-## Conclusion
+### Supporting Files Included
+
+**CSV datasets**
+- Category color performance
+- Product type performance
+- Category and product-pair affinity
+- Overall and category-level forecast comparisons
+- Product-level forecast comparisons and predictions
+- Demand volatility analysis
+- Swimwear forecast evaluation and stability
+- Top 100 product weekly sales
+
+**Visualizations**
+- Product sales concentration
+- Category forecast performance
+- Demand volatility vs. forecast performance
+- Swimwear absolute forecast errors
 
 This project demonstrates how historical consumer purchasing patterns, product attributes, product affinity, and demand forecasting can support more informed fashion merchandising analysis.
 
